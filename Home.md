@@ -16,7 +16,7 @@ Tag page - Sean
 
 ### Release 0.1.0
 
-##### html
+#### html
 **index.html page**
   * Include html framework and basic styling (_index.scss) for header / footer
   * Buttons for additional page views (`views/questions.html`, `views/selected.html`, and `views/submit.html`)
@@ -32,13 +32,13 @@ Tag page - Sean
   * Include html framework `<form>` and basic styling (_submit.scss) for submitting question body layout (placeholder mustaches if needed)
   * Plays nice with `index.html` as main body of single-page app
 
-##### css
+#### css
 **main.scss**
   * Remove styling from Yeoman boilerplate not needed
   * import additional style sheets used (`_index.scss`, `_questions.scss`, `_selected.scss`, `_submit.scss`)
   * Consistent use of bootstrap & user styles across pages
 
-##### js
+#### js
 **main.js**
   * Added IIFE
   * Added angular.module
