@@ -5,13 +5,16 @@
 * 4.) Questions and answers can be commented on `view/selected.html`
 
 ### Skitches
-* Home page - Phil
-![](https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/home)
+#### Home page - Phil
 ![](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/home/StackOverflow_Home.png)
-* Question selected page - Jorge
-`https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/question`
-* Questions page - GatorPazz
-`https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/questions`
-* Tag page - Sean
-`https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/tags`
+#### Question selected page - Jorge
+![Answered](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/questions%20page/Answered.png)
+#### Questions page - GatorPazz
+![All Questions](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/All%20Questions/AllQuestionsMarked.png)
+![All Questions - 2nd](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/All%20Questions/AllQuestions2ndPartMarked.png)
+![](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/All%20Questions/AllQuestionsFooterMarked.png)
+#### Tag page - Sean
+![name](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/tags/name.png)
+![new](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/tags/new.png)
+![popular](https://github.com/jorgehjr84/TIY-Upvote/blob/develop/specs/tags/popular.png)
 
