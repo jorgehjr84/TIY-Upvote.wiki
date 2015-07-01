@@ -1,5 +1,3 @@
-### Release 0.1.0
-
 #### html
 **index.html page**
   * Include html framework and basic styling (_index.scss) for header / footer
