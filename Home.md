@@ -5,13 +5,13 @@
 * 4.) Questions and answers can be commented on `view/selected.html`
 
 ### Skitches
-Home page - Phil
+* Home page - Phil
 `https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/home`
-Question selected page - Jorge
+* Question selected page - Jorge
 `https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/question`
-Questions page - GatorPazz
+* Questions page - GatorPazz
 `https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/questions`
-Tag page - Sean
+* Tag page - Sean
 `https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/tags`
 
 ### Release 0.1.0
