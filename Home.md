@@ -6,7 +6,7 @@
 
 ### Skitches
 * Home page - Phil
-`https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/home`
+![](https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/home)
 * Question selected page - Jorge
 `https://github.com/TheIronYard--Orlando/TIY-Upvote/tree/master/specs/question`
 * Questions page - GatorPazz
