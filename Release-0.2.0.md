@@ -1,1 +1,1 @@
-* [] Restructure app
+* [ ] Restructure app
